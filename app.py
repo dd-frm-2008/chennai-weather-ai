@@ -7,7 +7,7 @@ from datetime import datetime
 
 # PAGE CONFIGURATION
 st.set_page_config(
-    page_title="Chennai Weather AI",
+    page_title="Chennai Weather App",
     page_icon="🌦️",
     layout="wide"
 )
@@ -65,7 +65,7 @@ p, label, span {
 
 
 # DASHBOARD HEADER
-st.title("🌦️ CHENNAI WEATHER AI")
+st.title("🌦️ CHENNAI WEATHER APP")
 st.caption("Your 72-hour weather dashboard | Chennai, Tamil Nadu")
 
 
