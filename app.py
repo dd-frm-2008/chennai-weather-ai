@@ -338,7 +338,7 @@ try:
     # FOOTER
     st.caption(
         "Weather forecast data provided by Open-Meteo. "
-        "This dashboard displays forecast data, not ML predictions."
+        "This dashboard displays forecast data based on weather model data"
     )
 
     st.caption(
